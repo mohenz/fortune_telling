@@ -1,4 +1,4 @@
-﻿import { useCallback, useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import type { FormEvent } from 'react'
 import { createRoot } from 'react-dom/client'
 import { calculateSaju, hasLeapMonth } from './calendar.js'
@@ -119,7 +119,7 @@ function BirthForm({ onResult }: { onResult: (result: Result) => void }) {
         {question.choice.options.map(option => <button key={option.value} type="button" onClick={() => check({ ...question.birth, [question.choice.type]: option.value })}>{option.label}</button>)}
       </div> : <button type="submit" className="primary">운세 보기 <span aria-hidden="true">→</span></button>}
     </form>
-    <footer>생일은 저장하지 않아요.<br />호스팅 업체에 접속 기록(IP)이 남을 수 있어요.</footer>
+    <footer>생일은 저장하지 않아요.</footer>
   </>
 }
 
