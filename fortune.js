@@ -1,4 +1,5 @@
 import copy from './data/fortune-2027.json' with { type: 'json' };
+import monthlyCopy from './data/monthly-2027.json' with { type: 'json' };
 import { getSolarTermStart } from './calendar.js';
 
 const areaTitles = ['돈', '일·공부', '사람', '생활'];
@@ -59,7 +60,7 @@ export function getFortune({ pillars, elements }) {
       const year = month === 1 ? 2028 : 2027;
       const title = `${year === 2028 ? '2028년 ' : ''}${month}월 · ${label}`;
       const startsAt = getSolarTermStart(year, month);
-      return { title, label, month, startsAt, text: copy.monthly[stemRelationship(stem, monthStem)] };
+      return { title, label, month, startsAt, text: copy.monthly[stemRelationship(stem, monthStem)], ...monthlyCopy[month] };
     }),
   };
 }

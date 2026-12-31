@@ -30,7 +30,7 @@ type Fortune = {
   summary: string
   caution: string
   areas: { title: string; text: string }[]
-  months: { title: string; text: string; startsAt: string }[]
+  months: { title: string; text: string; scene: string; action: string; startsAt: string }[]
 }
 type Result = { saju: Saju; fortune: Fortune }
 
@@ -146,7 +146,10 @@ function ResultScreen({ result, onShare, onReset }: { result: Result; onShare: (
       <h2>월별 운세</h2>
       <p className="month-note">정미년은 2027년 2월 입춘부터 시작해요. 2027년 1월은 병오년에 해당해 여기에는 표시하지 않아요.</p>
       <div className="months">{fortune.months.map((month, index) => <details key={month.startsAt} open={index === openMonth}>
-        <summary>{month.title}</summary><p>{month.text}</p>
+        <summary>{month.title}</summary>
+        <p>{month.text}</p>
+        <p>{month.scene}</p>
+        <p><strong>이달에 해볼 일</strong> {month.action}</p>
       </details>)}</div>
     </section>
     <details className="paper saju">
