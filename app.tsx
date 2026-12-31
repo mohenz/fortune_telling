@@ -187,7 +187,7 @@ function App() {
 
   return <div className={'page ' + screen + '-page'}>
     <header className="top">
-      <div><p>2027 정미년 무료 운세</p>{screen === 'birth' && <h1>등불을 든 붉은 양</h1>}</div>
+      <div><p>2027 정미년 운세</p>{screen === 'birth' && <h1>등불을 든 붉은 양</h1>}</div>
       <button className="font-toggle" type="button" aria-pressed={large} onClick={() => setLarge(!large)}>{large ? '글자 기본' : '글자 크게'}</button>
     </header>
     <main tabIndex={-1} ref={main}>

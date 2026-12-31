@@ -130,7 +130,7 @@ export function renderShare(container, { fortune, onBack }) {
         <h2 id="share-link-heading">대화방 링크 미리보기</h2>
         <figure class="share-site-preview">
           <img data-site-preview width="1200" height="630" alt="등불을 든 붉은 양">
-          <figcaption>2027 정미년 무료 사주운세</figcaption>
+          <figcaption>2027 정미년 사주운세</figcaption>
         </figure>
         <button type="button" class="share-button share-button-secondary" data-share-link></button>
         <p class="share-status" role="status" data-link-status></p>
